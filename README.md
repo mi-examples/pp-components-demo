@@ -1,5 +1,13 @@
 # React + TypeScript + PP Dev
 
+## ⚠️ Disclaimer
+
+This repository is provided as an example only. It is not actively maintained, and its
+dependencies (npm packages and any bundled third-party libraries) are not monitored or
+updated for security vulnerabilities, so it may contain components with known security issues.
+Use it at your own risk, and review and update all dependencies before using any part of it
+in your own environment.
+
 This template provides a minimal setup to get React working in PP Dev with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
